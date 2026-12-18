@@ -1,9 +1,10 @@
 # LeakHunter
 
 LeakHunter is the research implementation accompanying **Exposing
-Resource-Exhaustion DoS Vulnerabilities with Leak-Oriented Minimum Path Covers**.
-
-This release is a prototype. We will progressively update this repository with newer versions.
+Resource-Exhaustion DoS Vulnerabilities with Leak-Oriented Minimum Path Covers**,
+published at the 35th USENIX Security Symposium (USENIX Security 2026).
+Read the paper on the [USENIX website](https://www.usenix.org/conference/usenixsecurity26/presentation/zhan),
+where the artifact appendix is also available.
 
 ## Download
 
